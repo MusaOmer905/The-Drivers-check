@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+  
+<title> Drivers Check</title>
+<style>
+body{
+    background-image: url(https://acko-cms.ackoassets.com/how_to_drive_a_car_505f0dc8b3.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+h1{
+    color:green;
+}
+div{
+    background-color: lightslategray;
+    padding:10px;
+    width:60%;
+    border-radius:10px;
+}
+button{
+    padding:10px 15px;
+    background-color: lightgreen;
+    border:none;
+    border-radius:10px;
+    cursor: pointer;
+}
+  </style>
+</head>
+<body> 
+  <center>
+<h1> Driving Check</h1>
+<div id="div1">
+    <h3> Enter Your Age </h3>
+    <input type="number" id="age"> <br> <br>
+    <button onclick="drivingcheck()"> Check Allowance </button>
+    <h2 id="result"></h2>
+      </div>
+      <center>
+        <script>
+function drivingcheck(){
+let ageinput = document.getElementById("age").value;
+if( ageinput>=18){
+  document.getElementById("result").innerHTML = "Drivers Licence Accepted";
+  document.getElementById("result").style.color = "blue";
+}
+else{
+  document.getElementById("result").innerHTML = "Illegal Driver Detected INCRIPTION COMPLETE The Police is Coming BUDDY";
+  document.getElementById("result").style.color = "red";
+}
+}
+          </script>
+    </body>
+
+</html>
