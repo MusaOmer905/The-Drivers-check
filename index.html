@@ -40,9 +40,14 @@ button{
         <script>
 function drivingcheck(){
 let ageinput = document.getElementById("age").value;
+ageinput=Number(ageinput);
 if( ageinput>=18){
   document.getElementById("result").innerHTML = "Drivers Licence Accepted";
   document.getElementById("result").style.color = "blue";
+}
+else if(ageinput===17){
+  document.getElementById("result").innerHTML = "HMMM Learner I'll Let You Go Be Careful";
+  document.getElementById("result").style.color = "orange";
 }
 else{
   document.getElementById("result").innerHTML = "Illegal Driver Detected INCRIPTION COMPLETE The Police is Coming BUDDY";
